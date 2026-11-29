@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Swati Prasad’s data analyst portfolio, featuring retail sales, Airbnb pricing, and SQL business case studies.">
+  <title>Swati Prasad | Data Analyst</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap header">
+    <a class="brand" href="#main">Swati Prasad</a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="https://github.com/swatiprasad-data">GitHub</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="name">
+      <div>
+        <p class="eyebrow">Data Analyst</p>
+        <h1 id="name">Swati<br>Prasad<span>.</span></h1>
+        <p class="intro">I bring a bioinformatics research background to business analytics, with an interest in how data can explain changes in sales, pricing, and customer behavior.</p>
+        <a class="button" href="#projects">Explore projects</a>
+      </div>
+      <aside class="toolkit" aria-labelledby="toolkit-title">
+        <h2 id="toolkit-title">Analytics toolkit</h2>
+        <dl>
+          <div><dt>SQL</dt><dd>Querying and aggregation</dd></div>
+          <div><dt>Python / Pandas</dt><dd>Data cleaning and exploration</dd></div>
+          <div><dt>Tableau</dt><dd>Visualization and dashboards</dd></div>
+          <div><dt>Excel</dt><dd>Pivot tables and reporting</dd></div>
+        </dl>
+      </aside>
+    </section>
+    <section id="projects" class="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <h2 id="projects-title">Selected projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects by topic" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="sales" aria-pressed="false">Sales</button>
+          <button type="button" data-filter="pricing" aria-pressed="false">Pricing</button>
+          <button type="button" data-filter="sql" aria-pressed="false">SQL</button>
+        </div>
+        <p class="sr-only" id="filter-status" role="status"></p>
+        <div class="cards">
+          <article class="card" data-topic="sales">
+            <p class="eyebrow">Sales analytics</p>
+            <h3>Retail Sales Performance Analysis</h3>
+            <p>How does sales performance vary over time and across product categories?</p>
+            <details>
+              <summary>Analysis focus</summary>
+              <p>Track revenue and order volume over time, then break down the trends by category to investigate what drives changes in overall performance.</p>
+            </details>
+          </article>
+          <article class="card" data-topic="pricing">
+            <p class="eyebrow">Market analysis</p>
+            <h3>Airbnb NYC Market &amp; Pricing Analysis</h3>
+            <p>How do nightly listing prices vary across New York City?</p>
+            <details>
+              <summary>Analysis focus</summary>
+              <p>Compare median nightly prices by borough and room type, and examine how price distributions and outliers affect those comparisons.</p>
+            </details>
+          </article>
+          <article class="card" data-topic="sql">
+            <p class="eyebrow">Business analytics</p>
+            <h3>SQL Business Case Studies</h3>
+            <p>How can SQL answer questions about customers, orders, and revenue?</p>
+            <details>
+              <summary>Analysis focus</summary>
+              <p>Join related tables and use aggregations and window functions to summarize business activity, rank segments, and compare performance across periods.</p>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="wrap about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <div>
+        <p>My background is in bioinformatics research, where I developed an interest in drawing clear conclusions from complex data. I bring that same approach to business questions by checking data quality, documenting assumptions, and making results easy to interpret.</p>
+        <p class="credential">Google Data Analytics Certificate</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <span>Swati Prasad</span>
+    <a href="https://github.com/swatiprasad-data">GitHub profile</a>
+  </footer>
+</body>
+</html>
